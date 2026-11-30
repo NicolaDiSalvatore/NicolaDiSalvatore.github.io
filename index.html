@@ -205,5 +205,18 @@
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    // Count clicks on outbound and email links as GoatCounter events.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href^="http"], a[href^="mailto:"]');
+      if (!a || a.host === location.host || !window.goatcounter || !goatcounter.count) return;
+      goatcounter.count({
+        path: 'click: ' + (a.protocol === 'mailto:' ? 'email' : a.href),
+        title: (a.textContent.trim() || a.getAttribute('aria-label') || '').slice(0, 80),
+        event: true
+      });
+    });
+  </script>
+  <script data-goatcounter="https://nicolads.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

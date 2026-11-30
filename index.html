@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -102,11 +102,7 @@
               <li><strong>59%</strong> top-1 hit rate</li>
               <li><strong>36K+</strong> chunks</li>
             </ul>
-            <ul>
-              <li>Adaptive routing, query decomposition and citation-validated answers.</li>
-              <li>Hybrid retrieval: dense (Qdrant) + BM25 + cross-encoder reranking, evaluated on 300 labeled questions and with RAGAS.</li>
-              <li>Fault-tolerant FastAPI backend: LLM fallbacks, circuit breakers, token budgets; Prometheus and Langfuse monitoring.</li>
-            </ul>
+            <p class="desc">Agentic RAG with adaptive routing, query decomposition and citation-validated answers. Hybrid retrieval (dense Qdrant search, BM25 and cross-encoder reranking) is evaluated on 300 labeled questions and with RAGAS, and runs on a fault-tolerant FastAPI backend with LLM fallbacks, circuit breakers, token budgets, and Prometheus and Langfuse monitoring.</p>
             <div class="card-links">
               <a href="https://www.youtube.com/watch?v=PqflWFuLRwY" target="_blank" rel="noopener">▶ Watch demo</a>
               <a href="https://github.com/NicolaDiSalvatore/agentic-RAG-system" target="_blank" rel="noopener">View repository →</a>
@@ -122,14 +118,10 @@
           <div class="card-body">
             <h3><a href="https://github.com/NicolaDiSalvatore/BachGen" target="_blank" rel="noopener">BachGen</a></h3>
             <p class="stack">PyTorch · MusicTransformer · MLflow · Docker · Gradio</p>
-            <ul>
-              <li>MLOps pipeline for symbolic music generation, reproducing Google's MusicTransformer.</li>
-              <li>Tokenization and evaluation components for structured musical data (JSB Chorales).</li>
-              <li>Modular training and inference with MLflow tracking and Docker containerization.</li>
-              <li>Trained model served via a Gradio interface and FastAPI backend.</li>
-            </ul>
+            <p class="desc">MLOps pipeline for symbolic music generation that reproduces Google's MusicTransformer, with tokenization and evaluation components for structured musical data (JSB Chorales), modular training and inference tracked with MLflow and containerized with Docker, and the trained model served through a Gradio interface and FastAPI backend.</p>
             <div class="card-links">
               <a href="https://www.youtube.com/watch?v=gNyv725rWb0" target="_blank" rel="noopener">▶ Watch demo</a>
+              <a href="https://huggingface.co/spaces/NicolaDiSalvatore/BachGen" target="_blank" rel="noopener">Try it on Hugging Face →</a>
               <a href="https://github.com/NicolaDiSalvatore/BachGen" target="_blank" rel="noopener">View repository →</a>
             </div>
           </div>

@@ -123,6 +123,10 @@ ul.metrics li {
 /* Project cards */
 .cards { display: grid; gap: 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .card.wide { grid-column: 1 / -1; }
+@media (min-width: 681px) {
+  .card.wide:has(> .media) { flex-direction: row; }
+  .card.wide > .media { flex: 0 0 42%; aspect-ratio: auto; min-height: 100%; border-bottom: 0; border-right: 1px solid var(--border); }
+}
 .card {
   display: flex; flex-direction: column; overflow: hidden;
   background: var(--surface); border: 1px solid var(--border);

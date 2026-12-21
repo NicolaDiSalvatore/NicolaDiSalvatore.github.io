@@ -66,8 +66,8 @@
           <li><strong>+14%</strong> recall</li>
         </ul>
         <ul>
-          <li>I'm building a RAG-based pipeline on Databricks to automate root cause analysis (RCA) presentations for batteries, drawing on historical data and analysis.</li>
-          <li>I contributed to an R&amp;D project on electric vehicle charging time, where I developed and evaluated tabular, deep learning and foundation models for time-series forecasting (including context optimization and fine-tuning). The models reduced the false alarm rate by 46% and increased recall by 14% (relative). I also collaborated with research teams on synthetic data generation and validation.</li>
+          <li>I'm developing an automated root cause analysis reporting system for electric vehicle batteries </li>
+          <li>I contributed to an R&amp;D project on electric vehicle charging time, where I developed and evaluated tabular, deep learning and foundation models for time-series forecasting (including context optimization and fine-tuning). The models reduced the false alarm rate by 46% and increased recall by 14% (relative). I also collaborated with research teams on synthetic data generation and validation</li>
         </ul>
       </article>
 
@@ -80,8 +80,8 @@
           <span class="date">Jul 2024 – Dec 2024</span>
         </div>
         <ul>
-          <li>I started a system for automating document classification and data extraction from unstructured data.</li>
-          <li>I designed unsupervised learning pipelines for customer segmentation, identifying 4 user types, in collaboration with marketing, product, and IT teams, and communicated results through visualizations and reports to support data-driven decisions.</li>
+          <li>I started a system for automating document classification and data extraction from unstructured data</li>
+          <li>I designed unsupervised learning pipelines for customer segmentation, identifying 4 user types, in collaboration with marketing, product, and IT teams, and communicated results through visualizations and reports to support data-driven decisions</li>
         </ul>
       </article>
     </section>
@@ -102,7 +102,7 @@
               <li><strong>59%</strong> top-1 hit rate</li>
               <li><strong>36K+</strong> chunks</li>
             </ul>
-            <p class="desc">Agentic RAG with adaptive routing, query decomposition and citation-validated answers. Hybrid retrieval (dense Qdrant search, BM25 and cross-encoder reranking) is evaluated on 300 labeled questions and with RAGAS, and runs on a fault-tolerant FastAPI backend with LLM fallbacks, circuit breakers, token budgets, and Prometheus and Langfuse monitoring.</p>
+            <p class="desc">I built an Agentic RAG pipeline with adaptive routing, query decomposition, and citation-grounded answers. I integrated hybrid retrieval (Qdrant, BM25, and cross-encoder reranking), benchmarked performance on 300 labeled questions using RAGAS, and developed a resilient FastAPI backend with LLM fallbacks, circuit breakers, token budgets, and Prometheus/Langfuse monitoring</p>
             <div class="card-links">
               <a href="https://www.youtube.com/watch?v=PqflWFuLRwY" target="_blank" rel="noopener">▶ Watch demo</a>
               <a href="https://github.com/NicolaDiSalvatore/agentic-RAG-system" target="_blank" rel="noopener">View repository →</a>
@@ -118,7 +118,7 @@
           <div class="card-body">
             <h3><a href="https://github.com/NicolaDiSalvatore/BachGen" target="_blank" rel="noopener">BachGen</a></h3>
             <p class="stack">PyTorch · MusicTransformer · MLflow · Docker · Gradio</p>
-            <p class="desc">MLOps pipeline for symbolic music generation that reproduces Google's MusicTransformer, with tokenization and evaluation components for structured musical data (JSB Chorales), modular training and inference tracked with MLflow and containerized with Docker, and the trained model served through a Gradio interface and FastAPI backend.</p>
+            <p class="desc">I built an end-to-end MLOps pipeline for symbolic music generation, reproducing Google's Music Transformer architecture. I implemented tokenization and evaluation components for structured musical data using the JSB Chorales dataset, developed modular training and inference workflows tracked with MLflow, and containerized the system with Docker. I also deployed the trained model through an interactive Gradio interface backed by a FastAPI service.</p>
             <div class="card-links">
               <a href="https://www.youtube.com/watch?v=gNyv725rWb0" target="_blank" rel="noopener">▶ Watch demo</a>
               <a href="https://huggingface.co/spaces/NicolaDiSalvatore/BachGen" target="_blank" rel="noopener">Try it on Hugging Face →</a>
@@ -129,14 +129,19 @@
 
         <article class="card wide">
           <div class="card-body">
-            <h3><a href="https://github.com/NicolaDiSalvatore/integrating-knowledge-graphs-with-logic-tensor-networks" target="_blank" rel="noopener">Knowledge Graphs + Logic Tensor Networks</a></h3>
-            <p class="stack">Master's thesis · Neuro-symbolic AI · Computer Vision · NLP</p>
-            <ul>
-              <li>Integrated the Visual Genome dataset with the ConceptNet knowledge graph using NLP techniques (tokenization, POS tagging, word embeddings) for semantic image interpretation.</li>
-              <li>Automatically generated seven types of first-order logic constraints from ConceptNet relationships and Numberbatch word embeddings.</li>
+            <h3><a href="https://github.com/NicolaDiSalvatore/ltn-grounded-axioms" target="_blank" rel="noopener">Knowledge Graphs + Logic Tensor Networks</a></h3>
+            <p class="stack">Master's thesis · Neuro-symbolic AI · Logic Tensor Networks · PyTorch · Gradio</p>
+            <ul class="metrics" aria-label="Key results">
+              <li><strong>+0.17</strong> ROC-AUC from axioms</li>
+              <li><strong>0.84</strong> domain ROC-AUC</li>
+              <li><strong>0.91</strong> membership ROC-AUC</li>
             </ul>
+            <p class="desc">For my master's thesis, I built a pipeline that turns Visual Genome, ConceptNet, and WordNet into first-order logic axioms for Logic Tensor Networks. I then extended it with a rigorous evaluation on held-out data: adding the axioms improved domain/range reasoning by +0.17 ROC-AUC over the same model trained on facts alone, in every seed, and outperformed an LLM baseline (gpt-oss-120b) on that task. I also added LLM-proposed axioms, a downstream relation-prediction task, and an interactive demo on Hugging Face.</p>
             <div class="card-links">
-              <a href="https://github.com/NicolaDiSalvatore/integrating-knowledge-graphs-with-logic-tensor-networks" target="_blank" rel="noopener">View repository →</a>
+              <a href="https://huggingface.co/spaces/NicolaDiSalvatore/ltn-grounded-axioms" target="_blank" rel="noopener">Try it on Hugging Face →</a>
+              <a href="https://github.com/NicolaDiSalvatore/ltn-grounded-axioms" target="_blank" rel="noopener">View repository →</a>
+              <a href="https://github.com/NicolaDiSalvatore/integrating-knowledge-graphs-with-logic-tensor-networks" target="_blank" rel="noopener">Original thesis code →</a>
+              <a href="https://webthesis.biblio.polito.it/33407/" target="_blank" rel="noopener">Read the thesis →</a>
             </div>
           </div>
         </article>

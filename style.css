@@ -208,7 +208,7 @@ ul.metrics li {
 }
 @media (prefers-color-scheme: dark) { .lt-tag { color: #0f1115; } }
 .lt-foot { text-align: center; margin-top: 32px; font-size: 14px; }
-.lt-foot a { color: var(--muted); }
+.lt-logo { display: block; width: 36px; height: 36px; margin: 0 auto; border-radius: 8px; }
 
 /* Mobile */
 @media (max-width: 680px) {

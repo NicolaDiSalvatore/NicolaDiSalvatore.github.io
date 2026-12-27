@@ -71,7 +71,6 @@ a:hover { text-decoration: underline; }
   opacity: .7;
 }
 body { overflow-x: clip; }
-.sublead { margin: 0 0 28px; color: var(--muted); font-size: 15px; }
 .hero-photo {
   float: right; width: 132px; height: 132px; margin: 0 0 16px 32px; border-radius: 50%;
   object-fit: cover; box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--accent);
@@ -81,7 +80,7 @@ body { overflow-x: clip; }
   font-size: 13px; color: var(--accent); margin: 0 0 12px; letter-spacing: .02em;
 }
 h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.1; margin: 0 0 20px; letter-spacing: -0.02em; }
-.lead { font-size: clamp(19px, 2.4vw, 22px); color: var(--text); max-width: 40ch; margin: 0 0 12px; line-height: 1.45; font-weight: 500; }
+.lead { font-size: clamp(19px, 2.4vw, 22px); color: var(--text); max-width: 40ch; margin: 0 0 28px; line-height: 1.45; font-weight: 500; }
 
 .cta { display: flex; flex-wrap: wrap; gap: 10px; }
 .btn {
@@ -122,10 +121,13 @@ ul.metrics li {
 
 /* Project cards */
 .cards { display: grid; gap: 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.card.wide { grid-column: 1 / -1; }
-@media (min-width: 681px) {
-  .card.wide:has(> .media) { flex-direction: row; }
-  .card.wide > .media { flex: 0 0 42%; aspect-ratio: auto; min-height: 100%; border-bottom: 0; border-right: 1px solid var(--border); }
+/* Three across on desktop, breaking out of the text column so cards stay readable */
+@media (min-width: 960px) {
+  .cards {
+    --cards-w: min(1240px, 100vw - 56px);
+    width: var(--cards-w); margin-left: calc((100% - var(--cards-w)) / 2);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 .card {
   display: flex; flex-direction: column; overflow: hidden;
@@ -222,6 +224,7 @@ ul.metrics li {
 }
 
 @media print {
+  .cards { width: auto; margin-left: 0; }
   .site-header, .cta, .media, .hero::before { display: none; }
   .cards { grid-template-columns: 1fr; }
   .hero-photo { width: 96px; height: 96px; box-shadow: none; }
